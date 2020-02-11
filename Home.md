@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+These are the reasons why my beard is grey.

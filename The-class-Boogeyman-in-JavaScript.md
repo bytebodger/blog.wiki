@@ -1,4 +1,4 @@
-JavaScript, and its evil nemesis object-oriented programming, have experienced some remarkable role reversals in the last 10+ years.  I'm old enough to remember when JavaScript was little more than a toy.  It's only real use was to dump some useless bit of real-time functionality in the middle of a web page.  (*Oh, look!  I've added a timer to the bottom of my page!*  Or... *Oh, look!  I built a calculator on my page - yeah, just like the one you already have on your desktop... but with fewer features and more bugs.*)
+JavaScript, and its evil nemesis Object-Oriented Programming, have experienced some remarkable role reversals in the last 10+ years.  I'm old enough to remember when JavaScript was little more than a toy.  It's only real use was to dump some useless bit of real-time functionality in the middle of a web page.  (*Oh, look!  I've added a timer to the bottom of my page!*  Or... *Oh, look!  I built a calculator on my page - yeah, just like the one you already have on your desktop... but with fewer features and more bugs.*)
 
 I'm also old enough to remember when the programming world was dominated by developers who would openly scoff at you if your weren't writing your code in a "real" language.  And when they said "real" language, they always meant - a compiled, object-oriented, strongly-typed language.  To be even more specific, most people preaching about "real" languages in the 90s and the early 00s were really just talking about *one* language - Java.  Starting from the mid-00s, C# soon became included in the hallowed pantheon of "real" languages. 
 
@@ -56,30 +56,34 @@ If you're a dev who's *confused* by the mere concept of classes, well... you mig
 
 Here's where, IMHO, all of the anti-`class` crusaders just miss the whole point.  In JavaScript, the `class` keyword... wait for it... doesn't actually *do* anything.  The introduction of `class` to the ECMA spec didn't add a single piece of new functionality.  All `class` "does" is it provides you with a shorthand way of doing *the exact same thing that you could always do in JavaScript from the beginning*.  Consider these two examples:
 
-    // Example A
-    const myObject = {
-       someProperty : 'foo',
-       anotherProperty : 'bar',
-       printToConsole : value => console.log(value),
-    }
-    console.log(myObject.someProperty);  // 'foo'
-    console.log(myObject.anotherProperty);  // 'bar'
-    console.log(myObject.printToConsole('foo bar'));  // 'foo bar'
+```javascript
+// Example A
+const myObject = {
+   someProperty : 'foo',
+   anotherProperty : 'bar',
+   printToConsole : value => console.log(value),
+}
+console.log(myObject.someProperty);  // 'foo'
+console.log(myObject.anotherProperty);  // 'bar'
+console.log(myObject.printToConsole('foo bar'));  // 'foo bar'
+```
 
 Or:
 
-    // Example B
-    class myClass {
-       someProperty = 'foo';
-       anotherProperty = 'bar';
-       function printToConsole(value) {
-          console.log(value);
-       }
-    }
-    const myObject = new myClass();
-    console.log(myObject.someProperty);  // 'foo'
-    console.log(myObject.anotherProperty);  // 'bar'
-    console.log(myObject.printToConsole('foo bar'));  // 'foo bar'    
+```javascript
+// Example B
+class myClass {
+   someProperty = 'foo';
+   anotherProperty = 'bar';
+   function printToConsole(value) {
+      console.log(value);
+   }
+}
+const myObject = new myClass();
+console.log(myObject.someProperty);  // 'foo'
+console.log(myObject.anotherProperty);  // 'bar'
+console.log(myObject.printToConsole('foo bar'));  // 'foo bar'    
+````
 
 Functionally speaking, what's the difference between A and B??  *Absolutely nothing.*  So here we have two different syntactic approaches to achieve *the exact same result*.  But some would have you believe that A is somehow... "good".  And B is somehow... ***evil***.  Hmm...
 
@@ -111,16 +115,21 @@ I've already covered how `class` is just a bit of JS syntactic sugar.  So let's 
 
 What's the difference between these two code snippets?
 
-    // Example A
-    const myfunction = function() {
-       console.log('it ran');
-    }
-    console.log(myFunction());  // 'it ran'
+```javascript
+// Example A
+const myfunction = function() {
+   console.log('it ran');
+}
+console.log(myFunction());  // 'it ran'
+```    
+    
 Or:
 
-    // Example B
-    const myFunction = () => console.log('it ran');
-    console.log(myFunction());  // 'it ran'
+```javascript
+// Example B
+const myFunction = () => console.log('it ran');
+console.log(myFunction());  // 'it ran'
+```    
 
 Obviously, there is no functional difference.  *They do the exact same thing.*  You see, arrow functions are nothing more than syntactic sugar.  They allow you to do the exact same thing that you were always doing in JavaScript, in a slightly different syntax.  Yes... an arrow function is generally seen to be "cleaner".  But there's nothing *wrong* about declaring your functions in the old-school format.
 

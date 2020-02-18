@@ -23,13 +23,13 @@ This approach isn't entirely *bad* or *wrong*.  In fact, it can lead to spectacu
  - **Many great coders are poor interviewers.**  
 If they were great interviewers, they probably wouldn't be in application development.  They'd be in HR.  Or they'd be recruiters.  But they're not in HR and they're not recruiters - because their primary skill set is coding - not talent assessment.  Many devs that I've seen pulled into these interviews can be downright surly, and this can turn a promising candidate into a nervous wreck.  (There's a *reason* why they spend their whole lives staring at computer monitors and interacting minimally with other living souls.)  Other coders I've met can actually be *too* forgiving when they're conducting whiteboard interviews.  They offer an endless series of ridiculously-leading questions that a savvy candidate can successfully "answer" without properly knowing the core issue being tested.  I've even seen where an interviewer will walk up to the whiteboard and basically code the solution *for the candidate* - and then will say after the interview, with a straight face, that the candidate "passed".
 
-- **Whiteboard interviews can foster pedantry.**
+- **Whiteboard interviews can foster pedantry.**  
 "Real" coders tend to live in their IDEs.  They've become accustomed to the shortcuts and code completions that are built into their chosen environment.  So when you put them in front of a whiteboard and ask them to just scrawl out some code, even the best devs can sometimes write some very, umm... *incomplete* code.  Does this make them a *bad* coder or a *poor* candidate??  Almost certainly not.  And this analog restriction is fine... as long as the interviewers are understanding (and even, *compassionate*) in what they're asking the candidate to do.  But I've seen too many scenarios where a highly-qualified candidate is passed over because some aspect of their whiteboard scrawlings wouldn't *compile* if it were dropped into an IDE.  In most scenarios, such a strict compliance with **perfect syntax** is just downright *unfair* to the candidate.  If the offered solutions is logically sound, but it's missing a few semicolons here or there, this should be no reason to eliminate a candidate.  But often, it *does* serve as a basis for elimination.  The key question you should ask yourself, when a candidate is whiteboarding a solution, is, "If this person were sitting at a full-fledged development environment, is it reasonable to assume that the minor flaws in their syntax would be quickly highlighted by the IDE - and fixed by the candidate?"  If the answer is, "Yes," then it's a waste of everyone's time to eliminate the candidate solely on this basis.
 
-- **Whiteboard interviews are too-often a test of whether the candidate knows/prefers to code *in the company's chosen style*.**
+- **Whiteboard interviews are too-often a test of whether the candidate knows/prefers to code *in the company's chosen style*.**  
 Whiteboard interviewers (often, developers who already work in the company) are frequently focused on *the specific way* that they've already chosen to write code for the company.  And they're often skeptical of anyone who hasn't already chosen to code in that particular style.  For example, a JavaScript team may ask a candidate to code a solution and, when the candidate starts writing their answer on the whiteboard, it may become apparent that the candidate chooses to write their functions in the "old school" JavaScript format - as opposed to using arrow functions.  In many frontend-developer whiteboard interviews, this can be a kiss-of-death for the candidate.  The existing devs, accustomed to seeing nothing-but-arrow functions, start huffing under their breath that this candidate sucks.  And everything in the interview from that point forward is nearly pointless.  Because the company's legacy devs have already decided that this candidate just can't cut it.  To be absolutely clear, if a candidate starts writing nothing but "old-school" function declarations, it's perfectly valid to ask them: *Have they used arrow functions before?  Do they understand them?  Could they use them if asked to?  Is there a particular reason why they chose to use "old-school" function declarations in this particular solution?*  But too many times, these questions are never asked.  The existing dev team just looks at those "ugly" function declarations, chortles under their breath, and tells the hiring manager that this candidate should be eliminated.
 
-- **Whiteboard tasks are often assigned with confusing/ambiguous verbal instructions.**
+- **Whiteboard tasks are often assigned with confusing/ambiguous verbal instructions.**  
 No modern dev team that I know of wants to receive their specs solely as a set of verbal instructions.  But they can be perfectly happy foisting such verbal instructions on a nervous candidate fidgeting at the whiteboard.  They might ask something like, "Write an immutable function that accepts an array A consisting of integers X...n that will return an array of X...n in which all integers occur equal-to-or-less-than Y (assumed to be 1) times."  Of course, the simpler way to state this is, "Write a function that de-dupes an array of integers."  But too many times, the snarky in-house devs prefer to use the first description.  Then they sit back and chortle as the nervous candidate tries to properly *grok* exactly what was just asked of them.
 
 ## Effective Whiteboard Interviews
@@ -38,13 +38,17 @@ Does this mean that whiteboard interviews should be abandoned??  Of course not. 
 
  1. **Spend at least a modicum of time *training* your existing devs on how to ask effective interview questions.**  
 They may not *like* it.  But an untrained interviewer is often a liability.  Teach them to avoid leading questions.  Train them on how to assess the candidate's *mental process*, rather than focusing on semantic details.  Teach them how to make candidates (reasonably) comfortable - because nervousness is rarely a valid reason to eliminate a candidate.
- 3. **Have the coding exercises written down before the candidate(s) arrive.**  
+
+ 2. **Have the coding exercises written down before the candidate(s) arrive.**  
 You probably don't take kindly to oral-only instructions.  So don't expect your candidate to perform flawlessly with only oral instructions.
- 4. **Make every attempt to provide a workstation, with a pre-installed IDE upon which the candidates can demonstrate their solutions.**  
-No one codes in Notepad anymore.  And they don't code on whiteboards.  So don't use this handicap as an excuse to eliminate quality candidates.
- 5. **Encourage candidates to *talk* through their solutions.**  
+
+ 3. **Make every attempt to provide a workstation, with a pre-installed IDE upon which the candidates can demonstrate their solutions.**  
+ No one codes in Notepad anymore.  And they don't code on whiteboards.  So don't use this handicap as an excuse to eliminate quality candidates.
+ 
+ 4. **Encourage candidates to *talk* through their solutions.**  
 Are you fixated on the idea that they can write perfectly-compilable code on a whiteboard that perfectly achieves the goal in an artificially constricted time frame?  Or are you more concerned that the candidate has a solid (and *repeatable*) mental process that can be used to code *any* potential solution??
- 6. **Encourage candidates to write *language-agnostic* solutions.**  
+
+ 5. **Encourage candidates to write *language-agnostic* solutions.**  
 In other words, it's usually effective to say, "Write this Function X... *in any language that you're comfortable in*."  Some people balk at such a liberty.  Some people insist that, "We're hiring for someone who will write in Assembly language, that will connect to a React frontend, and will communicate with a MongoDB via GraphQL - so we need to see the solution coded with those exact tools."  But such restrictions are an arrogant folly.  You shouldn't be looking for devs who happened to have mastered *your exact tech stack*.  You should be looking for hot-shot developers.  Period.  *If some dev has spent 20 years mastering every aspect of C#, and C++, and Python, and Oracle, do you really think he's incapable of (quickly) picking up the TypeScript that you're using in your current environment??*
 
 ## The Perils of Coding Tests
@@ -145,9 +149,8 @@ Unfortunately, take-home coding exercises seem to be one of the most abused cudg
 
 Here is a very-literal example of a coding exercise that I was recently asked to complete just so I could *apply* to a given job:
 
-    You can choose any programming language and web development framework, database, 
-    and web server you like. The web application you need to build is a basic todo 
-    list application with the following requirements:
+    You can choose any programming language and web development framework, database, and web server you like. 
+    The web application you need to build is a basic todo list application with the following requirements:
     
     -   Users can view their todo lists.
     -   Users can add, remove, modify and delete todo entries.
